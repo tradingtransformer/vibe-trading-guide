@@ -71,7 +71,9 @@ Then ask about a company you already know. You'll see how it makes money, what c
 
 ## Who wrote this
 
-We are TradingTransformer Technologies, and we make [Charlie](https://apps.apple.com/us/app/apple-store/id6747843100?pt=127942485&ct=github-vibe-trading-guide&mt=8), an iPhone AI app that puts investing first. You ask about a company, and Charlie gives you the case for it, the case against it, and a score out of 100 with the reasons. So we have a side, and we have tried to be fair to everyone else on this page. Nobody paid to be here.
+We are TradingTransformer Technologies. We started by scaling transformers on trading. Now we are scaling RSI (recursive self-improvement, AI that helps improve itself) on trading.
+
+We make [Charlie](https://apps.apple.com/us/app/apple-store/id6747843100?pt=127942485&ct=github-vibe-trading-guide&mt=8), an iPhone AI app that puts investing first. You ask about a company, and Charlie gives you the case for it, the case against it, and a score out of 100 with the reasons. So we have a side, and we have tried to be fair to everyone else on this page. Nobody paid to be here.
 
 Found a mistake, or a project we should add? Please open an issue.
 
